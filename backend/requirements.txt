@@ -1,0 +1,9 @@
+flask
+pandas
+flask-cors
+flask-limiter
+pymongo
+scikit-learn
+nltk
+joblib
+python-dotenv

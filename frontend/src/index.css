@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1B4FD8;
+  --primary-hover: #1E40AF;
+  --safe: #138808;
+  --warning: #FF9933;
+  --danger: #DC2626;
+  --bg-light: #F8F9FF;
+  --text-main: #0F172A;
+  --text-muted: #475569;
+  --border-light: #E2E8F0;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-main);
+  font-family: 'Noto Sans', 'Noto Sans Devanagari', sans-serif;
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  font-size: 16px; /* Accessibility requirement */
+}
+
+.font-hindi {
+  font-family: 'Noto Sans Devanagari', 'Noto Sans', sans-serif;
+}
+
+.font-latin {
+  font-family: 'Noto Sans', sans-serif;
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: white;
+  padding: 0.875rem 1.75rem; /* Increased size for hit area */
+  border-radius: 0.875rem;
+  font-weight: 700;
+  transition: all 0.2s;
+  min-height: 48px; /* Accessibility requirement */
+}
+
+.btn-primary:hover {
+  background: var(--primary-hover);
+  transform: translateY(-1px);
+}
+
+.card {
+  background: white;
+  border: 1.5px solid var(--border-light);
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+}
+
+.pill-active {
+  background: var(--primary);
+  color: white;
+  border-radius: 2rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 700;
+}
+
+.pill-inactive {
+  background: white;
+  border: 2px solid var(--border-light);
+  color: var(--text-muted);
+  border-radius: 2rem;
+  padding: 0.75rem 1.5rem;
+  font-weight: 600;
+}
+
+input, select, textarea {
+  font-size: 16px !important; /* Accessibility requirement */
+  min-height: 48px;
+}
+
+h1 { font-size: 2.5rem; font-weight: 700; }
+h2 { font-size: 2rem; font-weight: 600; }
+h3 { font-size: 1.5rem; font-weight: 600; }
+
+@media (max-width: 640px) {
+  h1 { font-size: 1.875rem; }
+  h2 { font-size: 1.5rem; }
+  h3 { font-size: 1.25rem; }
+}
+
+/* Custom scrollbar for better visibility */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #aaa;
+}
