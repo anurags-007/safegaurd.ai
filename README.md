@@ -27,3 +27,4 @@ curl -X POST http://localhost:5000/api/scan \
      -H "Content-Type: application/json" \
      -d '{"content":"Your account is blocked","type":"message"}'
 ```
+# safegaurd.ai
